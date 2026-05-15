@@ -1,0 +1,13 @@
+opencv-python
+tensorflow
+keras
+numpy
+pandas
+matplotlib
+seaborn
+nltk
+librosa
+sounddevice
+scikit-learn
+streamlit
+deepface
